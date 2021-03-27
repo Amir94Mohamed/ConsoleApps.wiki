@@ -4,7 +4,7 @@
 I have always had an interest in creating code which developed my interest in software engineering. I wanted to develop something that could help a person with their day to day tasks or help make a difficult task simpler.
 ## CO453 Lesson : Tue 10:30 Nick
 ## Course Work Assessment Part A
-1. [App01: Distance Converter]()   
+1. [App01: Distance Converter](https://github.com/Amir94Mohamed/ConsoleApps/wiki/App-1-Distance-Converter)   
 2. [App02: BMI Calculator]()   
 3. [App03: Student Marks]()   
 4. [App04: Social Network]()
