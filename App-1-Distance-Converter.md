@@ -34,8 +34,7 @@ The Application should:
 This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
 ## Console Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
-## Unit Testing (24 Marks)
+https://github.com/Amir94Mohamed/ConsoleApps/blob/45d25150e5867d8a5db5aac445d930318efc216a/TestingApp1/TestingDistanceConverter/Test%201.png## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
 *This screen shot needs replacing by the students own unit testing*
