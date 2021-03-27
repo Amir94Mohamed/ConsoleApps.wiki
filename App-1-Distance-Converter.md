@@ -31,6 +31,7 @@ The Application should:
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20VS%20Class%20Diagram.jpg)
+
 This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
 ## Console Testing: Screen Shots (16 Marks)
@@ -69,4 +70,4 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 2. Second improvement, Would be the error message for invalid inputs. 
 3. Thirdly, I wanted a limited set of input that will prevent unnecessary inputs.
 4. I also want the option to reset the picked choice without restarting the project.
-5. Another extension i would like to add is the 
+5. Lastly i could have solved the automated calculations for unit testing.
