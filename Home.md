@@ -1,7 +1,7 @@
-# Wiki Home Page: Student Name ID: Amir Mohamed 21905318
+# Wiki Home Page: Amir Mohamed 21905318
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: BSc Cyber Security
-A paragraph of your interests in computing and why you enrolled in your course
+## Course: BSc Software Engineering 
+I have always had an interest in creating code which developed my interest in software engineering. I wanted to develop something that could help a person with their day to day tasks or help make a difficult task simpler.
 ## CO453 Lesson : Tue 10:30 Nick
 ## Course Work Assessment Part A
 1. [App01: Distance Converter]()   
