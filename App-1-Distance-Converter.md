@@ -70,4 +70,4 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 2. Second improvement, Would be the error message for invalid inputs. 
 3. Thirdly, I wanted a limited set of input that will prevent unnecessary inputs.
 4. I also want the option to reset the picked choice without restarting the project.
-5. Lastly i could have solved the automated calculations for unit testing.
+5. Lastly i could have solved the code for the automated calculations for the unit testing.
