@@ -45,28 +45,28 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 Miles | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 Miles | ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | ok |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 Miles | |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 Miles | |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 |  |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 |  |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 |  |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 |  |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 |  |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 |  |
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message | No error message | didnt work |
-| 02 | Invalid unit | choice = 55 | Error Message | Please, choose from the correct choice | Started again |
-| 03 | Invalid number | choice = "miles" | Error Message | Please, choose from the correct choice | Started again |
+| 01 | Invalid distance | miles = 1.0m | Error Message | No error message | Continued |
+| 02 | Invalid unit | choice = 55 | Error Message | Please, choose from the correct choice | Continued |
+| 03 | Invalid number | choice = "miles" | Error Message | Please, choose from the correct choice | Continued |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. First improvement, I would add is that unaccepted input will give the choice of reentering a valid number instead of continuing the project.
+2. Second improvement, Would be the error message for invalid inputs. 
+3. Thirdly, I wanted a limited set of input that will prevent unnecessary inputs.
+4. I also want the option to reset the picked choice without restarting the project.
+5. Another extension i would like to add is the 
