@@ -68,20 +68,20 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 12 | 2.1 | 86 | 19.5 (Normal) |
 
 [Imperial]
-| Test | Height (inches) | Weight (Pounds) | BMI |
-|:---:|-----|------|------|
-| 01 | 70 | 100 | 14.3 (Overweight) |
-| 02 | 71 | 101 | 14 (Underweight) |
-| 03 | 72 | 102 | 13.8 (Underweight) |
-| 04 | 73 | 103 | 13.5 (Underweight) |
-| 05 | 74 | 104 | 13.3 (Underweight) |
-| 06 | 75 | 105 | 13.1 (Underweight) |
-| 07 | 76 | 112 | 13.6 (Underweight) |
-| 08 | 77 | 118 | 13.9 (Underweight) | 
-| 09 | 78 | 128 | 14.7 (Underweight) |
-| 10 | 79 | 132 | 14.8 (Underweight) |
-| 11 | 80 | 150 | 16.4 (Underweight) |
-| 12 | 81 | 200 | 21.4 (Normal) |
+| Test | Weight & Height |  BMI |
+|:---:|-----|------|
+| 01 |  stones = 0 pounds = 2 feet = 2 inches = 2 |  BMI result 2.08/ you are underweight | 
+| 02 |  stones = 0 pounds = 8 feet = 7 inches = 3  |  BMI result 0.74/ you are underweight | 
+| 03 |  stones = 3 pounds = 5 feet = 3 inches = 2  |  BMI result 22.88/ you are Normal | 
+| 04 |  stones = 3 pounds = 5 feet = 3 inches = 3  |  BMI result 21.72/ you are Normal | 
+| 05 |  stones = 4 pounds = 2 feet = 3 inches = 3  |  BMI result 26.81/ you are overweight | 
+| 06 |  stones = 8 pounds = 5 feet = 4 inches = 5  |  BMI result 29.28 / you are overweight| 
+| 07 |  stones = 8 pounds = 7 feet = 4 inches = 3  |  BMI result 32.16/ you are Obese Class I | 
+| 08 |  stones = 9 pounds = 8 feet = 4 inches = 7  |  BMI result 31.14/ you are Obese Class I | 
+| 09 |  stones = 9 pounds = 10 feet = 4 inches = 3  |  BMI result 36.76/ you are Obese Class II| 
+| 10 |  stones = 10 pounds = 11 feet = 4 inches = 5  |  BMI result 37.79/ you are Obese Class II| 
+| 11 |  stones = 14 pounds = 34 feet = 3 inches = 4  |  BMI result 99.3/ you are Obese Class III| 
+| 12 |  stones = 15 pounds = 16 feet = 7 inches = 3  |  BMI result 0.74/ you are Obese Class III|
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
