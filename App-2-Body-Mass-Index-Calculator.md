@@ -45,9 +45,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+<img src="https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp2/WebApp%20Home.png" width="400" />    
+<img src="https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp2/WebApp%20BMI%20Calculator.png" width=400" />    
+<img src="" width=400" />     
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
@@ -87,9 +87,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. One improvement is to ensure that the BMI gives a result. I was unable to fully code it
+2. As an Extension I wanted that when the results are shown it would also include the BAME and the weight class
+3. Another Extension is that when starting the application it will be easier to fill in either your metric and imperial measurements.
