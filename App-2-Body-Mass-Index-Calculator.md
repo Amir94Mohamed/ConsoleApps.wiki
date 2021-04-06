@@ -33,7 +33,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should add a full class diagram here*
 ## Testing
 ### Console Screen Shots (12 Marks)
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
 1. Starting the Application
 2. Inputting values
 3. Outputting results
@@ -43,7 +42,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Calculator](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp2/TestingApp2.png)    
 [Other Testing](https://github.com/Amir94Mohamed/ConsoleApps/tree/master/TestingApp2)
 ### Web Screen Shots (12 Marks)
-*Please replace these examples*    
 
 <img src="https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp2/WebApp%20Home.png" width="400" />    
 <img src="https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp2/WebApp%20BMI%20Calculator.png" width=400" />    
@@ -84,8 +82,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 11 |  stones = 14 pounds = 34 feet = 3 inches = 4  |  BMI result 99.3/ you are Obese Class III| 
 | 12 |  stones = 15 pounds = 16 feet = 7 inches = 3  |  BMI result 20.99/ you are Normal|
 
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+
 ## Evaluation (20 Marks)
 1. One improvement is to ensure that the BMI gives a result. I was unable to fully code it
 2. As an Extension I wanted that when the results are shown it would also include the BAME and the weight class
