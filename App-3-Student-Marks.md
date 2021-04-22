@@ -23,9 +23,9 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram (12 Marks)
-*to be inserted by the student*
+![Use Case Diagram](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp3/UML%20Use%20case%20diagram.png)
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+![Class Diagram](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp3/UML%20Class%20Diagram.png)
 ## Testing
 ### Example Screen Shots (36 Marks)
 ![Testing Student Grades](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp3/Student%20Grades%201..png)
@@ -36,8 +36,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The app only displays the student's name along with their marks. Adding more details of the student like a unique id, date of birth will make the application more realistic.
+2. The application is very limited by only having minimum data necessary, adding further features like detailed marks of multiple subject for each student would give the user more reason to use it and allow more organisation of data.
+3. Printing the current date and time at the end of each print request.  
+4. Another improvement i would like to add is the ability to add and remove students. 
