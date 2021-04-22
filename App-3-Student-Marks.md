@@ -28,6 +28,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ## Testing
 ### Example Screen Shots (36 Marks)
+![Testing Student Grades](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp3/Student%20Grades%201..png)
+![Testing Student Grades](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp3/Student%20Grades%20Results.png)
 
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
 ### Results of Unit Testing (44 Marks)
