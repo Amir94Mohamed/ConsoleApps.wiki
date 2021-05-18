@@ -32,9 +32,8 @@ The user can:-
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. First improvement, Would have been better if I had completed all the requirements on both, the console and the web version.
+2. It would be better if the app was able to add friends and then use the above mentioned features, and that would at least make the app look realistic.
+3. Another limitation is that because i wasn't able to complete the web version its very complicated to understand the app. i wanted it to make it look much better aesthetic wise. 
+4. If i had enough time i wanted to make sure that the app has a very attractive design and have more features in the future.
