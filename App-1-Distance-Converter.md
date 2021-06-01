@@ -51,18 +51,18 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 Miles | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 Miles | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | |
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 |  |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 |  |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 |  |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 |  |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 |  |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 |  |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | correct|
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | correct|
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 Miles | correct|
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 Miles | correct|
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | correct|
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | correct|
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | correct |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | correct |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | correct |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | correct |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | correct |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | correct |
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
