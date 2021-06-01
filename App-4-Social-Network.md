@@ -25,8 +25,7 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 ![Diagram](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp4/DIagram1.png)
 ### UML: Class Diagram (14 marks)
-![Diagram](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp4/DIagram2.png)
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Diagram](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp4/Diagram2.png)
 ## Testing (18 marks)
 ![Testing App04](https://github.com/Amir94Mohamed/ConsoleApps/blob/master/TestingApp4/Testing%20App4.png)
 ### Black Box Testing
