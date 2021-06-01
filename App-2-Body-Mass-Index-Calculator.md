@@ -84,6 +84,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 
 ## Evaluation (20 Marks)
-1. One improvement is to ensure that the BMI gives a result. I was unable to fully code it
+1. One improvement is to ensure that the BMI gives a result. I was unable to fully code it.
 2. As an Extension I wanted that when the results are shown it would also include the BAME and the weight class
 3. Another Extension is that when starting the application it will be easier to fill in either your metric and imperial measurements.
+4. Adjust the web app version. Fix the size and the overlapping text. 
+5. colour coded results. I wanted to give each BMI class a different colour to make it more aesthetically pleasing and shows user if they are healthy a green colour and if not a red or other for each class.
