@@ -40,3 +40,4 @@ The first version of this application will allow a tutor to enter a single mark 
 2. The application is very limited by only having minimum data necessary, adding further features like detailed marks of multiple subject for each student would give the user more reason to use it and allow more organisation of data.
 3. Printing the current date and time at the end of each print request.  
 4. Another improvement i would like to add is the ability to add and remove students. 
+5. Another addition i would like to add would be colour code for each grade. shows a colour that was given for the grade such as A would have a green colour and F would have a red. 
